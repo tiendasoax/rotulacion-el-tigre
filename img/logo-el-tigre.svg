@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 264 52" role="img" aria-labelledby="logo-title">
+  <title id="logo-title">Rotulación Digital EL TIGRE</title>
+  <!-- Minimalist print-registration mark -->
+  <g transform="translate(2,4)">
+    <rect x="0" y="0" width="44" height="44" fill="#111111"/>
+    <!-- Outer registration crosshair lines -->
+    <line x1="22" y1="5" x2="22" y2="39" stroke="#FFFFFF" stroke-width="1.5"/>
+    <line x1="5" y1="22" x2="39" y2="22" stroke="#FFFFFF" stroke-width="1.5"/>
+    <!-- Concentric target rings -->
+    <circle cx="22" cy="22" r="11" fill="none" stroke="#FFFFFF" stroke-width="1.75"/>
+    <circle cx="22" cy="22" r="4.5" fill="#FFFFFF"/>
+    <!-- Restrained CMYK corner calibration dots -->
+    <rect x="4" y="4" width="5" height="5" fill="#009FE3"/>
+    <rect x="35" y="35" width="5" height="5" fill="#E6007E"/>
+  </g>
+  <!-- Strong Swiss wordmark -->
+  <text x="58" y="30" fill="#111111" font-family="'Archivo', 'Helvetica Neue', Arial, sans-serif" font-size="29" font-weight="800" letter-spacing="-0.8">EL TIGRE</text>
+  <line x1="58" y1="36" x2="256" y2="36" stroke="#D4D4D8" stroke-width="1"/>
+  <text x="58" y="47" fill="#52525B" font-family="'Work Sans', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="2.3">ROTULACIÓN DIGITAL</text>
+</svg>
